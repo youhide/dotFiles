@@ -12,11 +12,12 @@ size = 12
 line_height = 1.3
 
 [window]
-# iTerm: 120×35, 10% transparency with blur.
+# iTerm: 120×35, 10% transparency, blur radius 15.
 columns = 120
 rows = 35
 opacity = 0.9
 blur = true
+blur_radius = 15
 padding = 5
 
 [cursor]
