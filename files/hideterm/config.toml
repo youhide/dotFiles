@@ -1,0 +1,47 @@
+# hideTerm, set up like the iTerm2 profile in files/iterm2.
+# Linked to ~/.config/hideterm by hidedot.conf.yaml. The settings window
+# (cmd-,) writes its changes back into this file.
+
+# Your iTerm colors, in both light and dark mode.
+theme = "iTerm Dracula"
+
+[font]
+# iTerm: JetBrainsMonoNFM-Regular 12.
+family = "JetBrainsMono Nerd Font Mono"
+size = 12
+line_height = 1.3
+
+[window]
+# iTerm: 120×35, 10% transparency with blur.
+columns = 120
+rows = 35
+opacity = 0.9
+blur = true
+padding = 5
+
+[cursor]
+# iTerm: underline cursor that does not blink.
+shape = "underline"
+blink = false
+
+[terminal]
+# iTerm: 1000 lines of scrollback; Option types special characters.
+scrollback = 1000
+option_as_meta = false
+
+[notifications]
+# iTerm: visual bell, no notification for the bell.
+visual_bell = true
+bell = false
+
+[themes."iTerm Dracula"]
+foreground = "#e6e6e6"
+background = "#1e1f29"
+cursor = "#bbbbbb"
+cursor_text = "#ffffff"
+selection = "#44475a"
+selection_text = "#ffffff"
+palette = [
+    "#000000", "#ff5555", "#50fa7b", "#f1fa8c", "#bd93f9", "#ff79c6", "#8be9fd", "#bbbbbb",
+    "#555555", "#ff5555", "#50fa7b", "#f1fa8c", "#bd93f9", "#ff79c6", "#8be9fd", "#ffffff",
+]

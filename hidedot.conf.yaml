@@ -20,6 +20,7 @@
     ~/.npmrc: ~/.dotFiles/files/npmrc
     ~/.hushlogin: ~/.dotFiles/files/hushlogin
     ~/.config/nvim: ~/.dotFiles/files/nvim
+    ~/.config/hideterm: ~/.dotFiles/files/hideterm
 
   # Clone git repositories
   git:

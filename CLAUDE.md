@@ -15,6 +15,10 @@ symlink target.
 `files/iterm2/com.googlecode.iterm2.plist` is a backup, deliberately not linked
 (iTerm2 rewrites it constantly).
 
+`~/.config/hideterm` -> `files/hideterm`. `config.toml` there mirrors the iTerm2
+profile (font, size, colors, transparency, cursor). hideTerm's settings window
+writes into it, so its edits show up in git.
+
 ## Neovim
 
 Neovim 0.12, macOS only. Plugin manager is lazy.nvim; one file per area under

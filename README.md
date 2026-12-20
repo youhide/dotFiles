@@ -24,6 +24,7 @@ hidedot            # apply
 | `vimrc` | Vim configuration (fallback for `sudo vi`) |
 | `nvim/` | Neovim configuration (lazy.nvim, Dracula, LSP) |
 | `iterm2/` | iTerm2 preferences backup (not symlinked) |
+| `hideterm/` | [hideTerm](https://github.com/youhide/hideTerm) configuration, matching the iTerm2 profile |
 | `npmrc` | NPM registries config |
 | `hushlogin` | Suppress login banner |
 
@@ -177,6 +178,8 @@ _SECRET_ENTRIES=(
 - [Homebrew](https://brew.sh/)
 - [Neovim](https://neovim.io/) 0.12+
 - [Neovide](https://neovide.dev) — `brew install --cask neovide-app` (the `v` launcher)
+- [hideTerm](https://github.com/youhide/hideTerm) — `brew install --cask youhide/tap/hideterm`
+- [JetBrainsMono Nerd Font](https://www.nerdfonts.com/) — `brew install --cask font-jetbrains-mono-nerd-font`
 - [TPM](https://github.com/tmux-plugins/tpm) — `git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm`
 
 `files/iterm2/com.googlecode.iterm2.plist` is a backup of the full iTerm2
